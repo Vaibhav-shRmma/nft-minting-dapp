@@ -39,9 +39,11 @@ npm install
 
 ### 3. Set up environment variables
 Create frontend/.env.local:
-NEXT_PUBLIC_RPC_URL=https://api.devnet.solana.com
-NEXT_PUBLIC_PINATA_JWT=your_pinata_jwt_here
-NEXT_PUBLIC_PROGRAM_ID=your_program_id_here
+-NEXT_PUBLIC_RPC_URL=https://api.devnet.solana.com
+
+-NEXT_PUBLIC_PINATA_JWT=your_pinata_jwt_here 
+
+-NEXT_PUBLIC_PROGRAM_ID=your_program_id_here
 
 ### 4. Build and deploy the Anchor program
 anchor build
